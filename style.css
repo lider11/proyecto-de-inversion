@@ -1,0 +1,52 @@
+
+body{
+font-family: system-ui;
+}
+
+.nav-link{
+font-weight:600;
+}
+
+.card{
+padding:20px;
+border:1px solid #e5e5e5;
+border-radius:10px;
+background:white;
+}
+
+.stat{
+padding:20px;
+border:1px solid #e5e5e5;
+border-radius:10px;
+text-align:center;
+background:white;
+}
+
+.input{
+padding:12px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+.btn{
+background:#0f4b39;
+color:white;
+padding:12px;
+border-radius:999px;
+font-weight:bold;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+width:55px;
+height:55px;
+background:#25D366;
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+border-radius:50%;
+font-size:22px;
+}
